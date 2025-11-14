@@ -20,12 +20,12 @@ while True:
 
     again = input("You want make I calculate another fare for you? (yes/no): ").lower()
     if again == "no":
-        print("\nOkay! See you next time. Bye! ")
+        print("......................Thank you for using Bright's Trotro Fare Calculator............................")
         break
     else:
         print("\nOkay! Let's go again...\n")
 
-print("......................Thank you for using Bright's Trotro Fare Calculator............................")
+
 
 
 

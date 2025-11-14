@@ -22,8 +22,7 @@ while True:
 
     again = input("Do you want to check another score? (yes/no): ").lower()
     if again == "no":
-        print("\nOkay! See you next time. Bye! ")
+        print("......................Thank you for using Bright's WAEC Grading System............................")
         break
     else:
         print("\nOkay! Let's go again...\n")
-    print("......................Thank you for using Bright's WAEC Grading System............................")

@@ -13,8 +13,7 @@ while True:
 
     again = input("Do you want to check another person? (yes/no): ").lower()
     if again == "no":
-        print("\nThank you for using Bright's EC Voting Eligibility Checker. Goodbye!")
+        print("......................Thank you for using Bright's EC Voting Eligibility Checker............................")
         break
     else:
         print("\nLet's check another person...\n")
-print("......................Thank you for using Bright's EC Voting Eligibility Checker............................")

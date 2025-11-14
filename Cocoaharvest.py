@@ -19,8 +19,7 @@ while True:
 
     again = input("Do you want to estimate another yield? (yes/no): ").lower()
     if again == "no":
-        print("\nOkay! See you next time. Bye! ")
+        print("......................Thank you for using Bright's Cocoa Farm Yield Estimator............................")
         break   
     else:
         print("\nOkay! Let's go again...\n")
-print("......................Thank you for using Bright's Cocoa Farm Yield Estimator............................")
